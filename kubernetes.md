@@ -1,0 +1,1 @@
+ minikube start -p k8s-vbox --driver=virtualbox --no-vtx-check --cpus=2 --memory=4096
