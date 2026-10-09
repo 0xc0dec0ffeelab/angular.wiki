@@ -1,6 +1,8 @@
  minikube start -p k8s-vbox --driver=virtualbox --no-vtx-check --cpus=2 --memory=4096
-
-
+ 
+ minikube stop -p k8s-vbox \
+ minikube start -p k8s-vbox --no-vtx-check
+ 
  minikube delete -p k8s-vbox
 
 
