@@ -102,15 +102,15 @@ backend/
 
 ## 4. 啟動與打包指令
 
-| 指令                    | 功能                         | 使用情境     |
-| --------------------- | -------------------------- | -------- |
-| `npm start`           | 啟動 NestJS                  | 一般執行     |
-| `npm run start:dev`   | 監聽程式碼變更、自動重新啟動             | 本機開發     |
-| `npm run start:debug` | 啟動 Debug 模式                | 除錯       |
-| `npm run build`       | 編譯 TypeScript 成 JavaScript | 正式打包     |
-| `npm run start:prod`  | 執行編譯後的程式                   | 正式環境     |
-| `npm test`            | 執行單元測試                     | 測試       |
-| `npm run test:e2e`    | 執行端對端測試                    | API 整合測試 |
+
+- `npm start`：啟動 NestJS，一般執行。
+- `npm run start:dev`：監聽程式碼變更並自動重新啟動，用於本機開發。
+- `npm run start:debug`：啟動 Debug 模式，用於除錯。
+- `npm run build`：將 TypeScript 編譯成 JavaScript，用於正式打包。
+- `npm run start:prod`：執行編譯後的程式，用於正式環境。
+- `npm test`：執行單元測試。
+- `npm run test:e2e`：執行端對端測試（E2E），用於 API 整合測試。
+
 
 ### 開發環境
 
