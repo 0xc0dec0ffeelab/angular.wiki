@@ -34,6 +34,9 @@ kubeseal `
   --scope strict `
   > infra/k8s/workloads/backend-sealedsecret.yaml
 
+
+kubectl apply -f infra/k8s/workloads/backend-sealedsecret.yaml
+
 ```
 
 讓 Sealed Secrets 接管現有 Secret
