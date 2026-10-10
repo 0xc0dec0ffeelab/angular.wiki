@@ -35,3 +35,11 @@ kubeseal `
   > infra/k8s/workloads/backend-sealedsecret.yaml
 
 ```
+
+讓 Sealed Secrets 接管現有 Secret
+
+```
+kubectl annotate secret angular-backend-secret `
+  -n angular-local `
+  sealedsecrets.bitnami.com/managed="true"
+```
