@@ -30,3 +30,8 @@ kubeseal `
   > infra/k8s/workloads/backend-sealedsecret.yaml
 
 ```
+
+從 Kubernetes 讀取現有 Secret。
+透過 Controller 的公開憑證加密 Secret。
+產生 SealedSecret YAML。
+將結果寫入 infra/k8s/workloads/backend-sealedsecret.yaml。
