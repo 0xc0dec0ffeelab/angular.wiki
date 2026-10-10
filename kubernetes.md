@@ -13,6 +13,11 @@ VM IP
 minikube ip -p k8s-vbox
 ```
 
+前端
+```
+http://[VM IP]:[traefik NodePort]
+```
+
 ## Secret
 ```
 # Secret
