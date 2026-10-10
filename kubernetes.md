@@ -8,6 +8,11 @@
  minikube delete -p k8s-vbox
 ```
 
+VM IP
+```
+minikube ip -p k8s-vbox
+```
+
 ## Secret
 ```
 # Secret
