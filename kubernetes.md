@@ -10,6 +10,7 @@
 
 ## Secret
 ```
+# Secret
 kubectl create namespace angular-local --dry-run=client -o yaml |
   kubectl apply -f -
 
@@ -18,6 +19,10 @@ kubectl create secret generic angular-backend-secret `
   --from-env-file=backend/.env
 
 
+# 從 Kubernetes 讀取現有 Secret。
+# 透過 Controller 的公開憑證加密 Secret。
+# 產生 SealedSecret YAML。
+# 將結果寫入 infra/k8s/workloads/backend-sealedsecret.yaml。
 
 kubectl get secret angular-backend-secret `
   -n angular-local `
@@ -30,8 +35,3 @@ kubeseal `
   > infra/k8s/workloads/backend-sealedsecret.yaml
 
 ```
-
-從 Kubernetes 讀取現有 Secret。
-透過 Controller 的公開憑證加密 Secret。
-產生 SealedSecret YAML。
-將結果寫入 infra/k8s/workloads/backend-sealedsecret.yaml。
