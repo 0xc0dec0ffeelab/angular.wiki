@@ -16,4 +16,17 @@ kubectl create namespace angular-local --dry-run=client -o yaml |
 kubectl create secret generic angular-backend-secret `
   --namespace=angular-local `
   --from-env-file=backend/.env
+
+
+
+kubectl get secret angular-backend-secret `
+  -n angular-local `
+  -o json |
+kubeseal `
+  --controller-name sealed-secrets-controller `
+  --controller-namespace kube-system `
+  --format yaml `
+  --scope strict `
+  > infra/k8s/workloads/backend-sealedsecret.yaml
+
 ```
